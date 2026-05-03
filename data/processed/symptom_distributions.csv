@@ -1,0 +1,13 @@
+value,count,symptom
+0.0,5023,sym_sleep_disturbance_bin
+1.0,3275,sym_sleep_disturbance_bin
+,1395,sym_sleep_disturbance_bin
+0.0,4164,sym_low_energy_bin
+1.0,4133,sym_low_energy_bin
+,1396,sym_low_energy_bin
+0.0,6165,sym_appetite_bin
+1.0,2134,sym_appetite_bin
+,1394,sym_appetite_bin
+0.0,6862,sym_concentration_bin
+1.0,1437,sym_concentration_bin
+,1394,sym_concentration_bin

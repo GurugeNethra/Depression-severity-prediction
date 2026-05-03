@@ -1,0 +1,2 @@
+task,best_model,model,accuracy,macro_f1,weighted_f1,balanced_accuracy,feature_set
+Stage 1 severity,cost_sensitive_xgboost,cost_sensitive_xgboost,0.7155797101449275,0.6075530918327688,0.7369730190909508,0.8338312109209518,external_only

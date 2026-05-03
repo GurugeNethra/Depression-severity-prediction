@@ -1,0 +1,6 @@
+task,best_model,feature_set,model_path,predictor_count,uses_stage1_probabilities
+stage1_severity,cost_sensitive_xgboost,external_only,/Users/nethraguruge/Documents/thesis_project/models/stage1_best_model.pkl,16,False
+stage2_sleep,xgboost_baseline,baseline,/Users/nethraguruge/Documents/thesis_project/models/stage2_sleep_best_model.pkl,16,False
+stage2_energy,logistic_baseline,baseline,/Users/nethraguruge/Documents/thesis_project/models/stage2_energy_best_model.pkl,16,False
+stage2_appetite,logistic_linked,linked,/Users/nethraguruge/Documents/thesis_project/models/stage2_appetite_best_model.pkl,21,True
+stage2_concentration,xgboost_baseline,baseline,/Users/nethraguruge/Documents/thesis_project/models/stage2_concentration_best_model.pkl,16,False
